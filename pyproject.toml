@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guesswho-engine"
+version = "0.1.0"
+description = "A tiny engine for Guess Who-style deduction board games: candidate elimination, question suggestion, and secret-free board share codes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Hinakoro" }]
+keywords = ["game", "deduction", "guess-who", "board-game"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
